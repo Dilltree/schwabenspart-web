@@ -98,20 +98,16 @@ export default function ImpressumPage() {
 
       <section>
         <h2 className="text-lg font-bold text-foreground mb-3">Streitschlichtung</h2>
+        {/* OS-Plattform-Hinweis entfernt (08.12.2026): Die EU-Plattform zur
+            Online-Streitbeilegung ist seit 20.07.2025 eingestellt, VO (EU) 2024/3228. */}
         <p className="text-muted leading-relaxed">
-          Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:{" "}
-          <a href="https://ec.europa.eu/consumers/odr" className="text-primary hover:underline" target="_blank" rel="noopener">
-            ec.europa.eu/consumers/odr
-          </a>
-        </p>
-        <p className="text-muted leading-relaxed mt-3">
           Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer
           Verbraucherschlichtungsstelle teilzunehmen.
         </p>
       </section>
 
       <p className="text-muted/50 text-sm text-center pt-4 border-t border-black/5">
-        Stand: April 2026
+        Stand: Dezember 2026
       </p>
     </div>
   );

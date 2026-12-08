@@ -78,8 +78,8 @@ const translations = {
   // App CTA
   "app.title": { de: "Deine Finanzen im Griff — mit der Schwabe-App", en: "Master your finances — with the Schwabe App" },
   "app.subtitle": {
-    de: "Tracke Einnahmen & Ausgaben, setze Sparziele und bekomme personalisierte KI-Spartipps. Kostenlos für Android.",
-    en: "Track income & expenses, set savings goals and get personalized AI saving tips. Free for Android.",
+    de: "Tracke Einnahmen & Ausgaben und setze Sparziele. Offline, ohne Bank-Anbindung, ohne KI. Für Android.",
+    en: "Track income & expenses and set savings goals. Offline, no bank connection, no AI. For Android.",
   },
   "app.cta": { de: "Jetzt laden", en: "Download now" },
 

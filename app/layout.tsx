@@ -36,7 +36,9 @@ export const metadata: Metadata = {
     ? { google: process.env.GOOGLE_SITE_VERIFICATION }
     : undefined,
   alternates: {
-    canonical: "/",
+    // "./" wird je Seite gegen den eigenen Pfad aufgelöst. Vorher stand hier "/",
+    // damit nannten alle Seiten ohne eigene Angabe die Startseite als Original.
+    canonical: "./",
   },
   openGraph: {
     type: "website",
